@@ -1,0 +1,296 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite it using
+  the metadata below.
+
+title: >-
+  DonatJS Kasir: A Zero-Dependency JSON-Driven Point of Sale Module
+  for Web Applications
+
+abstract: >-
+  DonatJS Kasir is a lightweight Point of Sale (POS) module built on top
+  of DonatJS Core (EC00202414144, DJKI). It extends the DonatJS polymorphic
+  component dispatch system via a patch file (kasir.patch.js) that registers
+  a fully self-contained `kasir` component — covering product catalog
+  management, reactive cart, multi-method payment processing (Tunai, QRIS,
+  Debit, Transfer), and browser-native receipt printing — without any
+  external dependency or build step. The product catalog is defined as a
+  plain JSON array (pages.kasir[].products) and can optionally be fetched
+  from a REST API endpoint. Payment behavior, tax, discount, and UI options
+  are configured from a single JSON object, keeping all business logic
+  separate from markup. Developed at Sismadi Lab (sismadi.com) — Experimental
+  Zone, where Frameworks Are Born Before Becoming Products — owned by
+  PT Sismadi Langit Solusi. Designed for SME cashier counters, campus lab
+  demonstrations, and resource-constrained retail environments in Indonesia.
+
+authors:
+  - family-names: Sismadi
+    given-names: Wawan
+    orcid: "https://orcid.org/0009-0007-2685-5663"
+    affiliation: >-
+      Program Studi Informatika, Universitas IPWIJA, Bogor, Indonesia;
+      Program Doktor Informatika, Universitas Ahmad Dahlan,
+      Yogyakarta, Indonesia;
+      PT Sismadi Langit Solusi, Jakarta, Indonesia
+    alias: DonatJS
+    email: wawan@sismadi.com
+
+identifiers:
+  - type: url
+    value: "https://github.com/donatjs/kasir"
+    description: "DonatJS Kasir GitHub repository"
+  - type: url
+    value: "https://donatjs.github.io/core/"
+    description: "DonatJS Core live demo — base engine of DonatJS Kasir"
+  - type: url
+    value: "https://sismadi.com"
+    description: >-
+      Sismadi Lab — Experimental Zone, where frameworks are born before
+      becoming products. Open tinkering space owned by PT Sismadi Langit
+      Solusi.
+
+repository-code: "https://github.com/donatjs/kasir"
+url: "https://donatjs.github.io/core/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-01-01"
+
+type: software
+
+keywords:
+  - DonatJS
+  - DonatJS Kasir
+  - point of sale
+  - POS
+  - kasir
+  - client-side rendering
+  - JSON-driven rendering
+  - web framework
+  - vanilla JavaScript
+  - zero dependency
+  - no-build step
+  - component architecture
+  - polymorphic dispatch
+  - retail application
+  - QRIS
+  - payment processing
+  - receipt printing
+  - Sismadi Lab
+  - Indonesian web
+  - SME technology
+  - educational technology
+  - low-resource computing
+  - front-end development
+  - PT Sismadi Langit Solusi
+
+references:
+  - type: software
+    title: >-
+      DonatJS Core: A Zero-Dependency JSON-Driven Client-Side Router
+      and UI Rendering Engine
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+        orcid: "https://orcid.org/0009-0007-2685-5663"
+    year: 2024
+    doi: "10.5281/zenodo.20282077"
+    repository-code: "https://github.com/donatjs/core"
+    notes: >-
+      DonatJS Core (EC00202414144, DJKI) is the base engine on which
+      DonatJS Kasir is built. Patent application S00202503129 (DJKI).
+
+  - type: software
+    title: >-
+      SVG.js: A Lightweight JSON-Driven SVG Icon Rendering Engine
+      for Resource-Constrained Web Environments
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+        orcid: "https://orcid.org/0009-0007-2685-5663"
+    year: 2026
+    doi: "10.5281/zenodo.20282077"
+    repository-code: "https://github.com/bayamjs/svg"
+    notes: >-
+      SVG.js is the integrated icon rendering component in the DonatJS
+      ecosystem, used by DonatJS Kasir for UI icons.
+
+  - type: software
+    title: >-
+      Ktupad Core: A Lightweight PHP PDO Engine for JSON-Driven
+      CRUD Operations
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+        orcid: "https://orcid.org/0009-0007-2685-5663"
+    year: 2026
+    doi: "10.5281/zenodo.20273747"
+    repository-code: "https://github.com/ktupad/core"
+    notes: >-
+      Ktupad Core (EC00201952487, DJKI) is the foundational PHP framework
+      from 2019 — first generation of the lineage: Ktupad → BayamJS → DonatJS.
+
+  - type: software
+    title: "BayamJS: A JavaScript MVC Framework"
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+        orcid: "https://orcid.org/0009-0007-2685-5663"
+    year: 2023
+    notes: >-
+      BayamJS (EC00202367008, DJKI) is the second-generation JavaScript MVC
+      framework predecessor, born at Sismadi Lab in 2023.
+
+  - type: article
+    title: >-
+      Implementasi Arsitektur Microservice pada Aplikasi Bank Sampah
+      Digital Berbasis DonatJS
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+      - family-names: Martono
+        given-names: "Besar Agung"
+      - family-names: Hartini
+        given-names: "Estuti Fitri"
+      - family-names: Putri
+        given-names: "Dika Wahyudanti"
+    year: 2025
+    journal: "CENDEKIA Jurnal Ilmu Pengetahuan"
+    volume: 5
+    issue: 4
+    doi: "10.51878/cendekia.v5i4.7140"
+    notes: >-
+      Demonstrates DonatJS applied to a real-world transactional web
+      application — directly relevant to the Kasir module context.
+
+  - type: article
+    title: >-
+      Penerapan Presensi Daring Berbasis WebAssembly dan Microservices
+      untuk Pengenalan Wajah pada Learning Management System
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+      - family-names: Riadi
+        given-names: Imam
+      - family-names: Murinto
+        given-names: Murinto
+    year: 2026
+    journal: "EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi"
+    volume: 6
+    issue: 2
+    doi: "10.51878/edutech.v6i2.9474"
+
+  - type: article
+    title: >-
+      Perbandingan Performa Framework MVC dalam Sistem Kehadiran
+      Berbasis Pengenalan Wajah
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+      - family-names: Martono
+        given-names: "Besar Agung"
+      - family-names: Susanto
+        given-names: Yodi
+      - family-names: Muzaeni
+        given-names: Amin
+    year: 2025
+    journal: "EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi"
+    volume: 5
+    issue: 1
+    doi: "10.51878/edutech.v5i1.4405"
+
+  - type: article
+    title: >-
+      Implementasi Arsitektur Microservices pada Web Aplikasi
+      Penerimaan Mahasiswa Baru
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+      - family-names: Martono
+        given-names: "Besar Agung"
+      - family-names: Susanto
+        given-names: Yodi
+      - family-names: Muzaeni
+        given-names: Amin
+    year: 2024
+    journal: "EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi"
+    volume: 4
+    issue: 2
+    doi: "10.51878/edutech.v4i2.3062"
+
+  - type: article
+    title: >-
+      Comparative Analysis of CodeIgniter, Laravel and Ktupad Frameworks:
+      Case Study Online Exam Applications
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+      - family-names: Martono
+        given-names: "Besar Agung"
+      - family-names: Widyastuti
+        given-names: Titing
+    year: 2022
+    journal: "Indonesian Journal of Applied Research (IJAR)"
+
+  - type: book
+    title: "Pengembangan Aplikasi Web Modern dengan DonatJS"
+    authors:
+      - family-names: Sismadi
+        given-names: Wawan
+    year: 2024
+    publisher:
+      name: P4I
+    isbn: "978-623-848-897-1"
+
+  - type: article
+    title: >-
+      Optimise along the way: An industrial case study on web performance
+    authors:
+      - family-names: Riet
+        given-names: J.
+      - family-names: Malavolta
+        given-names: I.
+      - family-names: Ghaleb
+        given-names: T.
+    year: 2023
+    journal: "Journal of Systems and Software"
+    volume: 198
+    pages: 111593
+    doi: "10.1016/j.jss.2022.111593"
+
+  - type: article
+    title: >-
+      Conceptual Framework for Enhancing Front-end Web Performance:
+      Strategies and Best Practices
+    authors:
+      - family-names: Ekpobimi
+        given-names: "H. O."
+      - family-names: Kandekere
+        given-names: "R. C."
+      - family-names: Fasanmade
+        given-names: "A. A."
+    year: 2024
+    journal: "Global Journal of Advanced Research and Reviews"
+    volume: 2
+    issue: 1
+    start: 99
+    end: 107
+    doi: "10.58175/gjarr.2024.2.1.0032"
+
+  - type: article
+    title: >-
+      A mobile learning framework for higher education in resource
+      constrained environments
+    authors:
+      - family-names: Okai-Ugbaje
+        given-names: S.
+      - family-names: Ardzejewska
+        given-names: K.
+      - family-names: Imran
+        given-names: A.
+    year: 2022
+    journal: "Education and Information Technologies"
+    volume: 17
+    issue: 7
+    start: 3975
+    end: 3999
+    doi: "10.1007/s10639-022-11094-5"

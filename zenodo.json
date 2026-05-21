@@ -1,0 +1,94 @@
+{
+  "title": "DonatJS Kasir: A Zero-Dependency JSON-Driven Point of Sale Module for Web Applications",
+  "description": "DonatJS Kasir is a lightweight Point of Sale (POS) module built on top of DonatJS Core (EC00202414144, DJKI). It extends the DonatJS polymorphic component dispatch system via a patch file (kasir.patch.js) that registers a fully self-contained `kasir` component — covering product catalog management, reactive cart, multi-method payment processing (Tunai, QRIS, Debit, Transfer), and browser-native receipt printing — without any external dependency or build step.\n\nThe product catalog is defined as a plain JSON array (pages.kasir[].products) and can optionally be fetched from a REST API endpoint via api.base. Payment behavior, tax, discount, denomination shortcuts, and UI options are configured from a single JSON object, keeping all business logic separate from markup. The patch architecture means the DonatJS Core engine remains untouched — kasir.patch.js simply registers components.kasir into the existing dispatch table.\n\nDeveloped at Sismadi Lab (sismadi.com) — Experimental Zone, where Frameworks Are Born Before Becoming Products — owned by PT Sismadi Langit Solusi. The Sismadi Lab pipeline: sismadi.com (tinkering & proof of concept) → sismadi.sch.id (curated teaching materials) → sismadi.co.id (finished products). Nothing goes straight to production without passing through the lab.\n\nDesigned for SME cashier counters, campus lab demonstrations, and resource-constrained retail environments in Indonesia. Built on the DonatJS lineage: Ktupad (2019, EC00201952487) → BayamJS (2023, EC00202367008) → DonatJS (2024, EC00202414144).\n\nRepository: https://github.com/donatjs/kasir | Demo: https://donatjs.github.io/core/",
+  "creators": [
+    {
+      "name": "Sismadi, Wawan",
+      "affiliation": "Program Studi Informatika, Universitas IPWIJA, Jakarta, Indonesia; Program Doktor Informatika, Universitas Ahmad Dahlan, Yogyakarta, Indonesia; PT Sismadi Langit Solusi, Bekasi, Indonesia",
+      "orcid": "0009-0007-2685-5663"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "publication_date": "2026-01-01",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "DonatJS",
+    "DonatJS Kasir",
+    "point of sale",
+    "POS",
+    "kasir",
+    "client-side rendering",
+    "JSON-driven rendering",
+    "web framework",
+    "vanilla JavaScript",
+    "zero dependency",
+    "no-build step",
+    "component architecture",
+    "polymorphic dispatch",
+    "retail application",
+    "QRIS",
+    "payment processing",
+    "receipt printing",
+    "Sismadi Lab",
+    "Indonesian web",
+    "SME technology",
+    "educational technology",
+    "low-resource computing",
+    "front-end development",
+    "web performance",
+    "DOM injection",
+    "PT Sismadi Langit Solusi"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/donatjs/core",
+      "resource_type": "software"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://doi.org/10.5281/zenodo.20282077",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://doi.org/10.5281/zenodo.20273747",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "relation": "isRelatedTo",
+      "identifier": "https://sismadi.com",
+      "resource_type": "other"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "https://donatjs.github.io/core/",
+      "resource_type": "other"
+    }
+  ],
+  "references": [
+    "Sismadi, W. (2024). DonatJS Core: A Zero-Dependency JSON-Driven Client-Side Router and UI Rendering Engine (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20282077",
+    "Sismadi, W. (2026). SVG.js: A Lightweight JSON-Driven SVG Icon Rendering Engine for Resource-Constrained Web Environments (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20282077",
+    "Sismadi, W. (2026). Ktupad Core: A Lightweight PHP PDO Engine for JSON-Driven CRUD Operations (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20273747",
+    "Sismadi, W., Martono, B. A., Hartini, E. F., & Putri, D. W. (2025). Implementasi Arsitektur Microservice pada Aplikasi Bank Sampah Digital Berbasis DonatJS. CENDEKIA Jurnal Ilmu Pengetahuan, 5(4). https://doi.org/10.51878/cendekia.v5i4.7140",
+    "Sismadi, W., Riadi, I., & Murinto. (2026). Penerapan Presensi Daring Berbasis WebAssembly dan Microservices untuk Pengenalan Wajah pada Learning Management System. EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi, 6(2). https://doi.org/10.51878/edutech.v6i2.9474",
+    "Sismadi, W., Martono, B. A., Susanto, Y., & Muzaeni, A. (2025). Perbandingan Performa Framework MVC dalam Sistem Kehadiran Berbasis Pengenalan Wajah. EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi, 5(1). https://doi.org/10.51878/edutech.v5i1.4405",
+    "Sismadi, W., Martono, B. A., Susanto, Y., & Muzaeni, A. (2024). Implementasi Arsitektur Microservices pada Web Aplikasi Penerimaan Mahasiswa Baru. EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi, 4(2). https://doi.org/10.51878/edutech.v4i2.3062",
+    "Sismadi, W. (2024). Pengembangan Aplikasi Web Modern dengan DonatJS. P4I. ISBN: 978-623-848-897-1",
+    "Sismadi, W., Martono, B. A., & Widyastuti, T. (2022). Comparative Analysis of CodeIgniter, Laravel and Ktupad Frameworks: Case Study Online Exam Applications. Indonesian Journal of Applied Research (IJAR).",
+    "Riet, J., Malavolta, I., & Ghaleb, T. (2023). Optimise along the way: An industrial case study on web performance. Journal of Systems and Software, 198, 111593. https://doi.org/10.1016/j.jss.2022.111593",
+    "Ekpobimi, H. O., Kandekere, R. C., & Fasanmade, A. A. (2024). Conceptual Framework for Enhancing Front-end Web Performance: Strategies and Best Practices. Global Journal of Advanced Research and Reviews, 2(1), 099–107. https://doi.org/10.58175/gjarr.2024.2.1.0032",
+    "Okai-Ugbaje, S., Ardzejewska, K., & Imran, A. (2022). A mobile learning framework for higher education in resource constrained environments. Education and Information Technologies, 17(7), 3975–3999. https://doi.org/10.1007/s10639-022-11094-5"
+  ],
+  "notes": "Intellectual Property Context: DonatJS Kasir is built on DonatJS Core, registered as Copyright EC00202414144 at the Direktorat Jenderal Kekayaan Intelektual (DJKI), Republic of Indonesia. Patent application (simple patent): S00202503129 (DJKI) for a structured-data-document-based web interface rendering system with polymorphic dispatch mechanism. Foundational lineage: Ktupad Core (EC00201952487) and BayamJS (EC00202367008). Related reference book: 'Pengembangan Aplikasi Web Modern dengan DonatJS' (P4I, 2024, ISBN 978-623-848-897-1). SINTA Author ID: 6848496. NIDN: 0816087703. Developed at Sismadi Lab — software framework experimentation space of PT Sismadi Langit Solusi (https://sismadi.com). Repository: https://github.com/donatjs/kasir | Demo: https://donatjs.github.io/core/",
+  "communities": [
+    {
+      "identifier": "zenodo"
+    }
+  ]
+}
