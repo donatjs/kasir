@@ -3,7 +3,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![HKI](https://img.shields.io/badge/HKI-EC00202414144-orange.svg)](https://dgip.go.id)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/donatjs/kasir)
-[![Built on DonatJS](https://img.shields.io/badge/built%20on-DonatJS%20Core-brown.svg)](https://donatjs.github.io/core/)
+[![Built on DonatJS](https://img.shields.io/badge/built%20on-DonatJS%20Core-brown.svg)](https://donatjs.github.io/core/)  
+
+![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-ES6%2B-yellow)
+![Zero Dependency](https://img.shields.io/badge/Zero-Dependency-green)
+![No Build Step](https://img.shields.io/badge/No--Build-Step-blue)
+![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20319532-blue)
+[![Live Demo](https://img.shields.io/badge/demo-live%20preview-blueviolet.svg)](https://donatjs.github.io/kasir/)
+
 
 A zero-dependency, JSON-driven Point of Sale (POS) module built on top of DonatJS Core.
 
